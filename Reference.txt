@@ -1,0 +1,49 @@
+Ribeiro, M. T., Singh, S., & Guestrin, C. (2016).
+Why Should I Trust You? Explaining the Predictions of Any Classifier.
+Google Scholar: https://scholar.google.com/scholar?q=why+should+i+trust+you+explaining+the+predictions
+
+Lundberg, S. M., & Lee, S. I. (2017).
+A Unified Approach to Interpreting Model Predictions (SHAP).
+Google Scholar: https://scholar.google.com/scholar?q=unified+approach+to+interpreting+model+predictions
+
+Breiman, L. (2001).
+Random Forests. Machine Learning Journal.
+Google Scholar: https://scholar.google.com/scholar?q=random+forests+breiman
+
+Molnar, C. (2020).
+Interpretable Machine Learning.
+Google Scholar: https://scholar.google.com/scholar?q=interpretable+machine+learning+molnar
+
+Harris, J. L., Bargh, J. A., & Brownell, K. D. (2009).
+Priming Effects of Television Food Advertising on Eating Behavior.
+ScienceDirect: https://www.sciencedirect.com/search?qs=food%20advertising%20eating%20behavior
+
+Boyland, E. J., & Halford, J. (2013).
+Television Advertising and Branding Effects on Eating Behaviour.
+ScienceDirect: https://www.sciencedirect.com/search?qs=television%20advertising%20children%20diet
+
+Sadeghirad, B., et al. (2016).
+Influence of Unhealthy Food Marketing on Children’s Dietary Intake.
+Google Scholar: https://scholar.google.com/scholar?q=unhealthy+food+marketing+children+diet
+
+Kelly, B., et al. (2019).
+Digital Food Marketing to Children and Adolescents.
+ScienceDirect: https://www.sciencedirect.com/search?qs=digital%20food%20marketing%20adolescents
+
+World Health Organization (2020).
+Food Marketing Exposure and Power.
+Google Scholar: https://scholar.google.com/scholar?q=WHO+food+marketing+children
+
+Samek, W., et al. (2019).
+Explainable AI: Interpreting Deep Learning.
+Scopus: https://www.scopus.com/results/results.uri?query=explainable%20ai%20deep%20learning
+
+Russell, S., & Norvig, P. (2021).
+Artificial Intelligence A Modern Approach.
+Google Scholar: https://scholar.google.com/scholar?q=artificial+intelligence+a+modern+approach
+
+Machine Learning in Public Health Behaviour Prediction
+ScienceDirect: https://www.sciencedirect.com/search?qs=machine%20learning%20public%20health%20prediction
+
+Predictive Analytics for Health Awareness Systems
+Scopus: https://www.scopus.com/results/results.uri?query=predictive%20analytics%20health%20behavior
